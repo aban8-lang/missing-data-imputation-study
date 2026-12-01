@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this research project, please cite it as follows."
+title: "Evaluating Missing-Data Imputation Techniques and Their Impact on Machine-Learning Performance"
+authors:
+  - family-names: "C.A."
+    given-names: "Muhammed Aban"
+    affiliation: "SRM University"
+version: 1.0.0
+date-released: 2026-12-02
+url: "https://github.com/aban8-lang/missing-data-imputation-study"
+abstract: >-
+  A reproducible experimental comparison of mean, median, and K-nearest
+  neighbours imputation on the scikit-learn Diabetes dataset using a
+  Random Forest regressor under simulated random missingness.
+keywords:
+  - Data Science
+  - Machine Learning
+  - Missing Data
+  - Imputation
+  - Reproducible Research
